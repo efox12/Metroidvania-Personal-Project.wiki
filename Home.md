@@ -33,7 +33,7 @@ Each character with their respective abilities should provide the player with un
 ### ************************Current Goals************************
 1. Make a fully functioning AI enemy with an idle, chase, and attack state.
 2. Fix ladders so that they are less buggy.
-3. Make highlight current possible grapple point.
+3. Highlight current possible grapple point.
 4. Refine current code to fix bugs and improve gameplay elements.
 
 ### ************************Long Term Goals************************

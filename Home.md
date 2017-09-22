@@ -10,9 +10,7 @@ Note: I am working on getting the gameplay running smoothly before working on th
 
 This game is currently set to feature 2D 16-bit medtroidvania style gameplay. The player will start out with only a basic moves that gets upgraded through exploration. What will make this game unique from most other popular medtroidvanias is that the player will not only gain new skills, but new playable characters as they proceed through the game. So far the game only has two characters, a thief and a wizard. 
 
-***
 
-***
 
 ### ************************Theif************************
 
@@ -23,9 +21,6 @@ The thief will be a close range mobility based character. For example the thief 
 
 The wizard, on the other hand will be more of a ranged character with utility. He will gain abilities such as a potion that he throws on the ground that is bouncy, the ability to teleport past barriers and throw bombs to uncover secret areas. His staff will shoot projectiles that do AOE damage. In addition to this the wizard will be a slower and his jumps will be more floaty than the thief. 
 
-***
-
-***
 
 Each character with their respective abilities should provide the player with unique puzzle solving and combat. Currently the player can switch between the characters at will, but this may be changed.
 
@@ -52,9 +47,7 @@ Each character with their respective abilities should provide the player with un
 5. Make characters customizable.
 6. Add skill trees
 
-***
 
-***
 # Current Progress
 
 ### Visuals

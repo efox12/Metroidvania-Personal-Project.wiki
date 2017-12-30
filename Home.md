@@ -25,15 +25,15 @@ Each character with their respective abilities should provide the player with un
   
 ##  Goals
 ### ************************Current Goals************************
-1. Make a fully functioning AI enemy with an idle, chase, and attack state.
-2. Fix ladders so that they are less buggy.
-3. Highlight current possible grapple point.
+1. ~~Make a fully functioning AI enemy with an idle, chase, and attack state.~~
+2. ~~Fix ladders so that they are less buggy.~~
+3. ~~Highlight current possible grapple point.~~
 4. Refine current code to fix bugs and improve gameplay elements.
 
 ### ************************Long Term Goals************************
 1. Add wizard character abilities.
 2. Create in-game tutorial
-3. Make items and power-ups acquirable and place them around the map.
+3. ~~Make items and power-ups acquirable and place them around the map.~~
 4. Add more enemy types.
 5. Add in a boss battle
 6. Improve animations and add particle effects
